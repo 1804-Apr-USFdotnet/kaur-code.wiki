@@ -1,14 +1,15 @@
 # project 1: restaurant review application
 April 2018 .NET / Pushpinder Kaur, Nick Escalona
+
 ## functionality
 * display top 3 restaurants by average rating
 * display all restaurants
   * should allow more than one method of sorting
 * display details of a restaurant
 * display all the reviews of a restaurant
-* search restaurants (e.g. by partial name), and display all matching results
 * create, update, delete restaurants
 * create, update, delete reviews
+* search restaurants (e.g. by partial name), and display all matching results
 
 ## structure
 ### class library
@@ -39,8 +40,9 @@ April 2018 .NET / Pushpinder Kaur, Nick Escalona
 * has a rating and other relevant data (e.g. reviewer name)
 
 ## technologies
-* .NET
+* C#/.NET
 * ADO.NET Entity Framework
 * ASP.NET MVC
-* Azure SQL Server or Amazon RDS for SQL Server
+* Amazon RDS for SQL Server
+* xUnit, NUnit, or MSTest
 * NLog
