@@ -41,7 +41,7 @@ April 2018 .NET / Pushpinder Kaur, Nick Escalona
 
 ## technologies
 * C#/.NET
-* ADO.NET Entity Framework
+* Entity Framework
 * ASP.NET MVC
 * Amazon RDS for SQL Server
 * xUnit, NUnit, or MSTest
